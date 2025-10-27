@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Xartech Graphic Designs | Creative Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<style>
+  /* Root theme */
+  :root {
+    --gradient-dark: linear-gradient(to bottom right, black, #1f2937, #1f2937);
+    --accent-1: #60a5fa;
+    --accent-2: #8b5cf6;
+    --text-primary: #f3f4f6;
+    --text-secondary: #9ca3af;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Inter', Inter Fallback;
+    background: var(--gradient-dark);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* Animated background particles */
+  canvas#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 1;
+  }
+
+  /* Header */
+  header {
+    text-align: center;
+    padding: 100px 20px 60px;
+    position: relative;
+    z-index: 1;
+  }
+
+  header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 4rem;
+    background: white;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+
+  header p {
+    font-size: 1.5rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* Gallery Grid */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    padding: 80px 80px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .gallery-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    transition: all 0.4s ease;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    position: relative;
+  }
+
+  .gallery-item:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 25px rgba(231, 230, 234, 0.3);
+    transform: translateY(-5px);
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    padding-bottom: 4px;
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.08);
+  }
+
+  .gallery-item a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 0.5px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.02);
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text-secondary);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    z-index: 1;
+  }
+
+  footer p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  footer .socials a {
+    color: var(--accent-1);
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+  }
+
+  footer .socials a:hover {
+    color: var(--accent-2);
+  }
+</style>
+</head>
+
+<body>
+  <canvas id="particles"></canvas>
+
+  <header>
+    <h1>Xartech Video Editing</h1>
+    <p>We don’t just edit videos — we craft compelling visual stories that engage, inspire, and leave a lasting impact on audiences worldwide.</p>
+  </header>
+
+  <section class="gallery">
+    <div class="gallery-item">
+      <a href="https://drive.google.com/file/d/1EIS5SmjH8JsvtUm0hjbH7hmyWy4oeAqD/view" target="_blank">
+        <img src="/Public/Screenshot 2025-10-27 at 4.50.59 PM.png" alt="Project 1" />
+        Delivery
+      </a>
+    </div>
+    <div class="gallery-item">
+      <a href="https://drive.google.com/file/d/1J2BjZfBr4tCoW8cFniaA7xUShg3IF1_u/view" target="_blank">
+        <img src="/Public/Screenshot 2025-10-27 at 4.52.13 PM.png" alt="Project 2" />
+        Selfie Coffee
+      </a>
+    </div>
+    <div class="gallery-item">
+      <a href="https://drive.google.com/file/d/1yQauMPt_KRtDkg4frc0FHWErs5lKOxXh/view?usp=drive_link" target="_blank">
+        <img src="/Public/Screenshot 2025-10-27 at 4.33.00 PM.png" alt="Project 3" />
+        Ghats Of Banaras
+      </a>
+    </div>
+    <div class="gallery-item">
+      <a href="https://drive.google.com/file/d/1Y9o_tMDqVhI6SnlSECJ41f3mutGyzOgl/view?usp=drive_link" target="_blank">
+        <img src="/Public/Screenshot 2025-10-27 at 4.35.58 PM.png" alt="Project 4" />
+        Shiv Barat
+      </a>
+    </div>
+
+     <div class="gallery-item">
+      <a href="https://drive.google.com/file/d/1GPdm0zvccm-oqvzrwhROU1SghTvnyIwi/view?usp=drive_link" target="_blank">
+        <img src="/Public/Screenshot 2025-10-27 at 4.37.27 PM.png" alt="Project 5" />
+        Varanasi Flower Show
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a href="https://drive.google.com/file/d/1wejSD_s0o-SKyQKhyNyr74oqRDJvPIVZ/view?usp=drive_link" target="_blank">
+        <img src="Public/Screenshot 2025-10-27 at 4.34.37 PM.png" alt="Project 6" />
+        Jeevan Ka Jhoola
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a href="https://www.instagram.com/reel/DIMcTmbB6_z/?igsh=aXB0am1ncjk5NzZ5" target="_blank">
+        <img src="Public/Screenshot 2025-10-27 at 4.55.19 PM.png" alt="Project 7" />
+        GDG
+      </a>
+    </div>
+
+    
+    <!-- more gallery items below -->
+  </section>
+
+  <footer>
+    <p>© 2025 Xartech Video Editing | Crafted with 🎨 Creativity & ✨ Passion</p>
+  
+  </footer>
+
+  <script>
+    // Simple animated particles background
+    const canvas = document.getElementById("particles");
+    const ctx = canvas.getContext("2d");
+
+    canvas.width = innerWidth;
+    canvas.height = innerHeight;
+
+    const particles = [];
+
+    for (let i = 0; i < 70; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2,
+        dx: (Math.random() - 0.5) * 0.7,
+        dy: (Math.random() - 0.5) * 0.7,
+      });
+    }
+
+    function drawParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = "rgba(255,255,255,0.6)";
+      particles.forEach(p => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      connectParticles();
+      moveParticles();
+      requestAnimationFrame(drawParticles);
+    }
+
+    function connectParticles() {
+      for (let a = 0; a < particles.length; a++) {
+        for (let b = a; b < particles.length; b++) {
+          const dx = particles[a].x - particles[b].x;
+          const dy = particles[a].y - particles[b].y;
+          const distance = Math.sqrt(dx * dx + dy * dy);
+          if (distance < 120) {
+            ctx.strokeStyle = "rgba(255,255,255,0.1)";
+            ctx.lineWidth = 0.5;
+            ctx.beginPath();
+            ctx.moveTo(particles[a].x, particles[a].y);
+            ctx.lineTo(particles[b].x, particles[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+    }
+
+    function moveParticles() {
+      particles.forEach(p => {
+        p.x += p.dx;
+        p.y += p.dy;
+        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+      });
+    }
+
+    window.addEventListener("resize", () => {
+      canvas.width = innerWidth;
+      canvas.height = innerHeight;
+    });
+
+    drawParticles();
+  </script>
+</body>
+</html>
